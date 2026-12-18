@@ -15,8 +15,8 @@ PHP 8.2+, Laravel 12, Sanctum, Jetstream, Livewire and Vite.
 Install Composer, PHP, Node.js and a local database, then run:
 
 ```bash
-git clone https://github.com/alndafm03/Prog_Uni.git
-cd Prog_Uni
+git clone https://github.com/alndafm03/apartment-rental-api.git
+cd apartment-rental-api
 composer install
 cp .env.example .env
 php artisan key:generate
